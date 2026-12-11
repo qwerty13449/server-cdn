@@ -1,0 +1,10 @@
+
+@font-face {
+    font-family: "DS-Digital";
+    font-weight: 500;
+    font-style: normal;
+    src:
+    url('./dsdigits.woff2') format('woff2'),
+    url('./dsdigits.woff') format('woff'), 
+    url('./dsdigits.ttf') format('truetype');
+}
