@@ -4,5 +4,5 @@
     font-weight: 500;
     font-style: normal;
     src:
-    url('/matricha/matricha.ttf') format('truetype');
+    url('./matricha.ttf') format('truetype');
 }
